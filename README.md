@@ -11,6 +11,7 @@ You can find me here: [Mastodon](https://social.tchncs.de/@oliverandrich) • [B
 ### Django & Python
 
 - **[django-tailwind-cli](https://github.com/django-commons/django-tailwind-cli)**: Django and Tailwind integration using the standalone Tailwind CSS CLI. No Node.js required.
+- **[django-pg-sse](https://github.com/oliverandrich/django-pg-sse)**: Server-sent events for Django over PostgreSQL LISTEN/NOTIFY, with replay of missed events. No Redis required.
 - **[django-project-starter](https://github.com/oliverandrich/django-project-starter)**: Django `startproject` template with batteries included and modern tooling.
 
 ### Elixir & Phoenix
