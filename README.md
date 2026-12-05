@@ -13,14 +13,17 @@ You can find me here: [Mastodon](https://social.tchncs.de/@oliverandrich) • [B
 - **[django-tailwind-cli](https://github.com/django-commons/django-tailwind-cli)**: Django and Tailwind integration using the standalone Tailwind CSS CLI. No Node.js required.
 - **[django-pg-sse](https://github.com/oliverandrich/django-pg-sse)**: Server-sent events for Django over PostgreSQL LISTEN/NOTIFY, with replay of missed events. No Redis required.
 - **[django-project-starter](https://github.com/oliverandrich/django-project-starter)**: Django `startproject` template with batteries included and modern tooling.
+- **[sikio](https://github.com/oliverandrich/sikio)**: Self-hosted media library for podcasts, YouTube, PeerTube and the Mediathek, with an inbox, a queue and a history.
 
 ### Elixir & Phoenix
 
 - **[ithibati](https://github.com/oliverandrich/ithibati)**: Passkey authentication for Elixir with accounts, WebAuthn credentials, recovery codes and revocable sessions.
 - **[ithibati-starter](https://github.com/oliverandrich/ithibati-starter)**: Opinionated Phoenix starter with Ithibati passkeys, Tailwind and Lucide.
 - **[jibu](https://github.com/oliverandrich/jibu)**: Thin Anthropic API client built on Req, with structured output, files, batches and a tool loop.
-- **[sikio](https://github.com/oliverandrich/sikio)**: Self-hosted media library for podcasts, YouTube and PeerTube with an inbox, a queue and a history.
-- **[peertube-embed-client](https://github.com/oliverandrich/peertube-embed-client)**: Dependency-free JavaScript client for the postMessage API of PeerTube embeds, used by sikio.
+
+### JavaScript
+
+- **[peertube-embed-client](https://github.com/oliverandrich/peertube-embed-client)**: Dependency-free JavaScript client for the postMessage API of PeerTube embeds.
 
 ### Go command-line tools
 
