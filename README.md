@@ -2,7 +2,7 @@ Hi, I'm **Oliver**. 👋 I am a developer, husband and cat daddy.
 
 By day, I work as the CTO of [alfa Media Partner GmbH](https://alfamedia.com). We build web and cloud-based solutions for the media industry. In my spare time, I tinker with Python and Django. Python was the first language in my career that I felt really productive in. Python, Java and JavaScript are where I earn my money.
 
-I am part of the [django-commons](https://github.com/django-commons) team and maintain [django-tailwind-cli](https://github.com/django-commons/django-tailwind-cli), which I started a few years ago. 
+I am a supporting member of the Python Software Foundation and a member of the [Django Software Foundation](https://www.djangoproject.com/foundation/individual-members/). I am also part of the [django-commons](https://github.com/django-commons) team and maintain [django-tailwind-cli](https://github.com/django-commons/django-tailwind-cli), which I started a few years ago. 
 
 You can find me here: [Mastodon](https://social.tchncs.de/@oliverandrich) • [Bsky](https://bsky.app/profile/someonewho.codes) • [Blog](https://someonewho.codes/) • [LinkedIn](https://www.linkedin.com/in/oliver-andrich-3a6a97200/) • [GitHub](https://github.com/oliverandrich)
 
