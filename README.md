@@ -15,13 +15,13 @@ You can find me here: [Mastodon](https://social.tchncs.de/@oliverandrich) • [B
 - **[django-pg-sse](https://github.com/oliverandrich/django-pg-sse)**: Server-sent events for Django over PostgreSQL LISTEN/NOTIFY, with replay of missed events. No Redis required. A [demo chat](https://github.com/oliverandrich/django-pg-sse-demo) shows it with htmx 4.
 - **[django-project-starter](https://github.com/oliverandrich/django-project-starter)**: Django `startproject` template with batteries included and modern tooling.
 
-### JavaScript
-
-- **[peertube-embed-client](https://github.com/oliverandrich/peertube-embed-client)**: Dependency-free JavaScript client for the postMessage API of PeerTube embeds.
-
 ### Applications
 
 - **[sikio](https://github.com/oliverandrich/sikio)**: Self-hosted media library for podcasts, YouTube, PeerTube and the Mediathek, with an inbox, a queue and a history.
+
+### JavaScript
+
+- **[peertube-embed-client](https://github.com/oliverandrich/peertube-embed-client)**: Dependency-free JavaScript client for the postMessage API of PeerTube embeds.
 
 ### Contributions
 
