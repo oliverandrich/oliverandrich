@@ -13,6 +13,7 @@ You can find me here: [Mastodon](https://social.tchncs.de/@oliverandrich) • [B
 - **[django-tailwind-cli](https://github.com/django-commons/django-tailwind-cli)**: Django and Tailwind integration using the standalone Tailwind CSS CLI. No Node.js required.
 - **[django-ithibati](https://github.com/oliverandrich/django-ithibati)**: Passkey-only accounts for Django, with sign-in, recovery codes, invitations and a confirming admin.
 - **[django-pg-sse](https://github.com/oliverandrich/django-pg-sse)**: Server-sent events for Django over PostgreSQL LISTEN/NOTIFY, with replay of missed events. No Redis required. A [demo chat](https://github.com/oliverandrich/django-pg-sse-demo) shows it with htmx 4.
+- **[django-static-bundle](https://github.com/oliverandrich/django-static-bundle)**: Native ES modules for Django, unbundled in development and one esbuild bundle after `collectstatic`. Also serves static files and media from the ASGI app. No Node.js required.
 - **[django-project-starter](https://github.com/oliverandrich/django-project-starter)**: Django `startproject` template with batteries included and modern tooling.
 
 ### Applications
