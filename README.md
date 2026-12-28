@@ -19,7 +19,7 @@ You can find me here: [Mastodon](https://social.tchncs.de/@oliverandrich) • [B
 
 ### Applications
 
-- **[sikio](https://github.com/oliverandrich/sikio)**: Self-hosted media library for podcasts, YouTube, PeerTube and the Mediathek, with an inbox, a queue and a history.
+- **[sikio](https://sikio.someonewho.codes/)**: Self-hosted media library for podcasts, YouTube, PeerTube and the Mediathek, with an inbox, a queue and a history.
 
 ### JavaScript
 
